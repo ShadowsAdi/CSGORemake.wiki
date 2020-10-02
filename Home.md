@@ -16,6 +16,7 @@ forward csgor_user_logging_in(id);
  *
  * @param id		Player index.
  */
+
 forward csgor_user_logging_out(id);
 
 /**
@@ -30,6 +31,7 @@ forward csgor_user_register(id);
  *
  * @param id		Player index.
  */
+
 forward csgor_user_password_failed(id);
 
 
@@ -50,6 +52,7 @@ forward csgor_user_assist(id, killer, victim, head);
  * @param event			Event type. (0 - Top Killer, 1 - Planter, 2 - Defuser)
  * @param kills			Player's kills.
  */
+
 forward csgor_user_mvp(id, event, kills);
 
 /**
@@ -74,6 +77,7 @@ forward csgor_user_craft(id);
  * @param cases			Amount of cases received by index.
  * @param points		Amount of points received by index.
  */
+
 forward csgor_user_levelup(id, keys, cases, points);
 
 ## Natives
@@ -92,6 +96,7 @@ native csgor_get_user_points(id);
  * @param amount	A valid amount of points.
  * @return		True on success, false otherwise.
  */
+
 native csgor_set_user_points(id, amount);
 
 /**
@@ -100,6 +105,7 @@ native csgor_set_user_points(id, amount);
  * @param id		Player index.
  * @return		Amount of dusts. -1 on error.
  */
+
 native csgor_get_user_dusts(id);
 
 /**
@@ -109,6 +115,7 @@ native csgor_get_user_dusts(id);
  * @param amount	A valid amount of dusts.
  * @return		True on success, false otherwise.
  */
+
 native csgor_set_user_dusts(id, amount);
 
 /**
@@ -117,6 +124,7 @@ native csgor_set_user_dusts(id, amount);
  * @param id		Player index.
  * @return		Amount of keys. -1 on error.
  */
+
 native csgor_get_user_keys(id);
 
 /**
@@ -126,6 +134,7 @@ native csgor_get_user_keys(id);
  * @param amount	A valid amount of keys.
  * @return		True on success, false otherwise.
  */
+
 native csgor_set_user_keys(id, amount);
 
 /**
@@ -134,6 +143,7 @@ native csgor_set_user_keys(id, amount);
  * @param id		Player index.
  * @return		Amount of cases. -1 on error.
  */
+
 native csgor_get_user_cases(id);
 
 /**
@@ -143,6 +153,7 @@ native csgor_get_user_cases(id);
  * @param amount	A valid amount of cases.
  * @return		True on success, false otherwise.
  */
+
 native csgor_set_user_cases(id, amount);
 
 /**
@@ -153,6 +164,7 @@ native csgor_set_user_cases(id, amount);
  * @param len		Max length of a output array.
  * @return		Player Rang ID. -1 on error.
  */
+
 native csgor_get_user_rang(id, output[], len);
 
 /**
@@ -162,6 +174,7 @@ native csgor_get_user_rang(id, output[], len);
  * @param rangid	A valid Rang ID.
  * @return		True on success, false otherwise.
  */
+
 native csgor_set_user_rang(id, rangid);
 
 /**
@@ -171,6 +184,7 @@ native csgor_set_user_rang(id, rangid);
  * @param skinid	A valid Skin ID.
  * @return		Amount of skins. -1 on error.
  */
+
 native csgor_get_user_skins(id, skinid);
 
 /**
@@ -178,6 +192,7 @@ native csgor_get_user_skins(id, skinid);
  *
  * @param id		Player index.
  */
+
 native csgor_set_user_all_skins(id);
 
 /**
@@ -188,6 +203,7 @@ native csgor_set_user_all_skins(id);
  * @param amount	A valid amount of skins.
  * @return		True on success, false otherwise.
  */
+
 native csgor_set_user_skins(id, skinid, amount);
 
 /**
@@ -196,4 +212,5 @@ native csgor_set_user_skins(id, skinid, amount);
  * @param id		Player index.
  * @return		True if it is, false otherwise.
  */
+
 native csgor_is_user_logged(id);
