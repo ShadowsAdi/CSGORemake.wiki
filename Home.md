@@ -8,6 +8,7 @@
  * @param id		Player index.
  * @return		True if it is, false otherwise.
  */
+
 forward csgor_user_logging_in(id);
 
 /**
